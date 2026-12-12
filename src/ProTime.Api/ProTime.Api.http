@@ -1,0 +1,11 @@
+@ProTime.Api_HostAddress = http://localhost:5020
+
+GET {{ProTime.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{ProTime.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

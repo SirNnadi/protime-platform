@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/ProTime.Api/ProTime.Api.csproj" />
+  <Project Path="src/ProTime.Core/ProTime.Core.csproj" />
+  <Project Path="tests/ProTime.Tests/ProTime.Tests.csproj" />
+</Solution>
